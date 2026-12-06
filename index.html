@@ -39,27 +39,15 @@
         </div>
         <div class="hero-meta"><span>TRANSFERRING TO GOVERNORS STATE · JAN 2027</span><span>SCROLL TO EXPLORE&nbsp; ↓</span></div>
       </div>
-      <div class="hero-art" aria-label="An animated anime-inspired construction scene with building blocks assembling" role="img">
-        <span class="art-index">CREATIVE WORKSHOP / 01</span>
-        <div class="scene-sun"></div>
-        <div class="scene-orbit"></div>
-        <div class="scene-card">
-          <span class="scene-card-label">THE CREATIVE PROCESS</span>
-          <span class="scene-card-heading">Idea<span>.</span><br>Build<span>.</span><br>Repeat<span>.</span></span>
-          <span class="scene-card-code">&lt; always learning /&gt;</span>
+      <aside class="hero-feature" aria-label="Selected projects">
+        <div class="hero-feature-top"><span>SELECTED WORK</span><span>01 — 02</span></div>
+        <p class="hero-feature-heading">Ideas built for<br><em>real people.</em></p>
+        <p class="hero-feature-intro">A selection of projects where design, code, and purpose come together.</p>
+        <div class="hero-feature-list">
+          <a href="#church-project"><span><small>01 / LIVE WEBSITE</small>Christ Apostolic Church</span><span aria-hidden="true">↗</span></a>
+          <a href="#dashboard-project"><span><small>02 / FRONT-END DEVELOPMENT</small>Tech.Care Dashboard</span><span aria-hidden="true">↗</span></a>
         </div>
-        <div class="site-building">
-          <div class="building-roof"></div>
-          <div class="building-floor floor-one"></div>
-          <div class="building-floor floor-two"></div>
-          <div class="building-floor floor-three"></div>
-          <div class="building-block block-one"></div>
-          <div class="building-block block-two"></div>
-          <div class="building-block block-three"></div>
-        </div>
-        <span class="build-label"><i></i> IN PROGRESS</span>
-        <span class="art-caption">IDEAS INTO<br>REALITY</span>
-      </div>
+      </aside>
     </section>
 
     <div class="highlights section-wrap" aria-label="Portfolio highlights">
@@ -86,7 +74,7 @@
           <div class="section-label"><span>02</span> SELECTED WORK</div>
           <p>Development and creative work<br>made for real people.</p>
         </div>
-        <article class="project-card church-project">
+        <article class="project-card church-project" id="church-project">
           <a href="https://christapostolicillinois.org/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Christ Apostolic Church of Illinois website">
             <div class="church-preview" aria-hidden="true">
               <div class="preview-browser"><i></i><i></i><i></i><span>christapostolicillinois.org</span></div>
@@ -98,7 +86,7 @@
           <div class="project-case-study">
             <section>
               <h4>The need</h4>
-              <p>Give visitors and members one place to learn about the church, find service information, and connect with its community.</p>
+              <p>My church really needed a website, so I decided to build one. I used my basic JavaScript knowledge and learned from YouTube tutorials as I worked on it, creating a place where visitors and members can find service information and connect with the community.</p>
             </section>
             <section>
               <h4>What I built</h4>
@@ -116,6 +104,47 @@
           </div>
           <div class="project-tools"><span>HTML</span><span>CSS</span><span>VISUAL STUDIO CODE</span><span>GITHUB</span><span>NETLIFY</span></div>
           <a class="project-visit" href="https://christapostolicillinois.org/" target="_blank" rel="noopener noreferrer">Visit the live site <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project-card portfolio-project dashboard-project" id="dashboard-project">
+          <div class="portfolio-preview" aria-hidden="true">
+            <div class="preview-browser"><i></i><i></i><i></i><span>TECH.CARE / PATIENT DASHBOARD</span></div>
+            <div class="portfolio-preview-content">
+              <span class="portfolio-preview-label">API · CHART.JS · RESPONSIVE</span>
+              <span class="portfolio-preview-title">Design to<br><span>live data.</span></span>
+              <span class="portfolio-preview-caption">An Adobe XD design turned into a working dashboard.</span>
+            </div>
+          </div>
+          <div class="project-info"><div><span class="project-type">NEWEST PROJECT · FRONT-END DEVELOPMENT</span><h3>Tech.Care Patient Dashboard</h3></div></div>
+          <p class="project-description">A responsive healthcare dashboard I built from an Adobe XD design. It signs in to a patient data API and fills every section with live data.</p>
+          <div class="project-case-study">
+            <section>
+              <h4>The challenge</h4>
+              <p>Match the design closely and replace every placeholder with real data from an API that requires a login.</p>
+            </section>
+            <section>
+              <h4>What I built</h4>
+              <p>A patient list, profile card, vitals cards, diagnostic table, lab results, and a six-month blood pressure chart.</p>
+            </section>
+            <section>
+              <h4>The result</h4>
+              <p>A complete dashboard that works on desktop, tablet, and phone, built with plain HTML, CSS, and JavaScript.</p>
+            </section>
+          </div>
+          <div class="portfolio-technical">
+            <div class="portfolio-technical-copy">
+              <span class="project-type">BEHIND THE BUILD</span>
+              <h4>How it works</h4>
+              <ul>
+                <li><strong>Authenticated API request:</strong> fetch() with a Basic Auth header encoded in code with btoa().</li>
+                <li><strong>Data shaped to fit the design:</strong> dates reformatted and six months of history reordered for the chart.</li>
+                <li><strong>Built from data:</strong> lists created with loops and createElement, with safe text updates.</li>
+                <li><strong>Chart and layout:</strong> Chart.js line chart, CSS Grid, Flexbox, and media queries.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="project-tools"><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span><span>CHART.JS</span><span>REST API</span></div>
+          <p class="project-description">Built as a front-end skills assessment. Code available on request.</p>
         </article>
 
         <article class="project-card portfolio-project">
