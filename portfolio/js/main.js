@@ -4,6 +4,17 @@ if (yearElement) {
   yearElement.textContent = new Date().getFullYear();
 }
 
+const siteHeader = document.querySelector(".site-header");
+
+if (siteHeader instanceof HTMLElement) {
+  const updateHeader = () => {
+    siteHeader.classList.toggle("is-scrolled", window.scrollY > 24);
+  };
+
+  updateHeader();
+  window.addEventListener("scroll", updateHeader, { passive: true });
+}
+
 const themeToggle = document.querySelector("#theme-toggle");
 const savedTheme = localStorage.getItem("portfolio-theme");
 const initialTheme = savedTheme === "dark" ? "dark" : "light";
